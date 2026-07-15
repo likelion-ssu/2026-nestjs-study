@@ -1,0 +1,25 @@
+{
+  "name": "lets-start",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc-watch --onSuccess \"node dist/app.js\"",
+    "start:dev": "tsc-watch --onSuccess \"node dist/app.js\"",
+    "prestart": "npm run build",
+    "start": "node dist/app.js",
+    "format": "prettier --write \"src/**/*.ts\" \"*.json\""
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.1",
+    "prettier": "^3.9.4",
+    "tsc-watch": "^7.2.1",
+    "typescript": "^6.0.3"
+  }
+}
