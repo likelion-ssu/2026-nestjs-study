@@ -8,7 +8,6 @@ import { ConfigModule } from '@nestjs/config';
 
 @Module({
   imports: [
-    CatsModule,
     ConfigModule.forRoot(),
     PassportModule.register({ defaultStrategy: 'jwt', session: false }),
 
